@@ -1,6 +1,8 @@
 # Hi there! 👋
 
-I'm kostchei - coding with the LLMs! 🤖 Zero knowledge of code, just the LLMs helping me build cool stuff.
+I'm kostchei - coding with the LLMs! 🤖 Zero knowledge of code, just the LLMs helping me build cool stuff. 
+
+energy: "Just Build it la!"
 
 ## 🚀 Live Applications
 
