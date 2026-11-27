@@ -1,8 +1,8 @@
-# Hi there! 👋
+# G'day from Kostchei! 👋
 
-I'm kostchei - coding with the LLMs! 🤖 Zero knowledge of code, just the LLMs helping me build cool stuff. 
+vibgineering 🤖 Zero knowledge of code under the hood, just the LLMs helping me build cool stuff. If it works, it functions. Also, yes security.
 
-energy: "Just Build it la!"
+energy: "Just Build It already!"
 
 ## 🚀 Live Applications
 
